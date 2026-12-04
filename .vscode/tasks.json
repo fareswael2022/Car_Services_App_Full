@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Start Demo Backend (port 3000)",
+      "type": "shell",
+      "command": "node Demo_Backend/Demo_Server.mjs",
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "2. Android: Build Debug APK",
+      "type": "shell",
+      "command": "./gradlew assembleDebug",
+      "options": { "cwd": "${workspaceFolder}/Android_App" },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Android: Install & Run on Emulator",
+      "type": "shell",
+      "command": "./gradlew installDebug && adb shell am start -n com.carservices.app.debug/com.carservices.app.Main_Activity",
+      "options": { "cwd": "${workspaceFolder}/Android_App" },
+      "problemMatcher": []
+    },
+    {
+      "label": "4. iOS: Generate Xcode Project (xcodegen)",
+      "type": "shell",
+      "command": "xcodegen generate",
+      "options": { "cwd": "${workspaceFolder}/iOS_App" },
+      "problemMatcher": []
+    },
+    {
+      "label": "5. iOS: Build & Run on Simulator",
+      "type": "shell",
+      "command": "xcodebuild -project Car_Services.xcodeproj -scheme Car_Services -destination 'platform=iOS Simulator,name=iPhone 18 Pro' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build && xcrun simctl boot 'iPhone 18 Pro' 2>/dev/null || true && open /Applications/Xcode.app/Contents/Applications/DeviceHub.app && xcrun simctl install booted build/Build/Products/Debug-iphonesimulator/Car_Services.app && xcrun simctl launch booted com.carservices.app",
+      "options": { "cwd": "${workspaceFolder}/iOS_App" },
+      "problemMatcher": []
+    },
+    {
+      "label": "6. iOS: Swift Type-Check (No Xcode Needed)",
+      "type": "shell",
+      "command": "swiftc -typecheck -swift-version 5 -target arm64-apple-macos14.0 -module-cache-path /tmp/swift_mod_cache -parse-as-library iOS_App/Car_Services/Core_Designsystem/*.swift iOS_App/Car_Services/Core_Network/*.swift iOS_App/Car_Services/Core_Security/*.swift iOS_App/Car_Services/Feature_Auth/*.swift iOS_App/Car_Services/Feature_Home/*.swift iOS_App/Car_Services/Feature_Station/*.swift iOS_App/Car_Services/App/*.swift",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0512EECC4F3A597076CCA08B /* Station_App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A574391FECB6AEEE7CA0071 /* Station_App.swift */; };
+		07025B4E6154A88640655EEE /* Bind_Screen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 158F83D2D3E4F18D3C18961D /* Bind_Screen.swift */; };
+		1019A11F3C88E2457574394F /* Orders_Checkout_Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AFED274E302E04E463C592E /* Orders_Checkout_Screens.swift */; };
+		2053F4C75A97AA5122F6FFFB /* Auth_Repository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48CD0B7DE15F2ED8AAD21D93 /* Auth_Repository.swift */; };
+		2879C0C9B0EE064B9FE00F05 /* Home_View_Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63C023FDEAC18E0CC6EBC42 /* Home_View_Model.swift */; };
+		342404CF3881C31E4F80F36D /* Home_Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B70C1A8E15BAD22065BC900 /* Home_Screens.swift */; };
+		3C576B4415F95F2AD9D79108 /* Money_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E2BFBCC0C35D4C2421C07A /* Money_Models.swift */; };
+		3F7AAF6658922D4AC0360CCC /* Cars_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BE1DBE680A03F8370282C73 /* Cars_Models.swift */; };
+		57CDEE6CDFADE74AD04C8F30 /* Api_Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57196C9E17B07E099BA90C63 /* Api_Result.swift */; };
+		5A54051463BDE515C10066F6 /* App_Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3999976ED1F4CEAC115DCCCC /* App_Strings.swift */; };
+		5C4E9F19652AF143E3E3070A /* Car_Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6FEC6B1017F0E98E758388 /* Car_Components.swift */; };
+		63EC84A4F9A7F3DB0358C628 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D733E2E1F435B97694E3B49 /* Keychain.swift */; };
+		65A3C149F3F3A2955E7F54D3 /* Team_Setup_Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = D33C8342706AB8D9206ED9C0 /* Team_Setup_Screens.swift */; };
+		692B35A71D01AB60EA3676E3 /* Api_Client.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A96A77FE3BB01BF4DEDD99 /* Api_Client.swift */; };
+		75175FB412FCA524544AAD8D /* Station_Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3740A87944BC24C59FDD89 /* Station_Core.swift */; };
+		77A952E98D1C7850077C512B /* Car_Services_Api.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B61A14548F5B1E8D6F0903F /* Car_Services_Api.swift */; };
+		8FA623C98055E43CF6216772 /* Api_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3679B011C7C2832845337D72 /* Api_Models.swift */; };
+		96461BE7AD7A6DEA4EE05BFA /* Orders_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 101548568BCA204407DA8494 /* Orders_Models.swift */; };
+		9FE51731121D47A776E2A3CF /* Json_Value.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D173390A7A76E0158F7F4F /* Json_Value.swift */; };
+		A0A0414E67C1DED827DFFDE1 /* App_Container.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43313B38118F51FD8F2EDA9 /* App_Container.swift */; };
+		A1955E46A8BB2DCD872EF995 /* Checkout_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B10A0F663D228543FF36B21 /* Checkout_Models.swift */; };
+		AD008D669790FCC3B7EAF6EB /* Car_Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F7090A4692340B49C0AB5DE /* Car_Theme.swift */; };
+		B2C6FEBC875EDE8D57022D1E /* Car_Visuals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502DF00DE434750BBF2A91C9 /* Car_Visuals.swift */; };
+		B4369DF645290FC52613751C /* Scan_Cars_Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31B47695CE5DE3349A460C70 /* Scan_Cars_Screens.swift */; };
+		B8658DD156C3CD94E9DCD385 /* Day_Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7017F91B0E1E6A80EB51368 /* Day_Screens.swift */; };
+		B8DB43CD8B2B9D539415982B /* Car_Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAB4DDC8CF713BF3F6E0FCB /* Car_Colors.swift */; };
+		BC976FA20795542238B3FAC6 /* Car_Ui_Kit.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09A8712F13AEC34022ADBF9 /* Car_Ui_Kit.swift */; };
+		BF15FA59229043DEFAE8E56D /* Face_Scanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5466ACB90796CB8A8E839F08 /* Face_Scanner.swift */; };
+		DA7B1CE6DA2E4CA6C49C3FBA /* System_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA66D42DBB1D475C2335179 /* System_Models.swift */; };
+		DFAF2B9FC17A2C8FB4B96459 /* Account_Setup_Screen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83040B3DFF6C410B1855FB12 /* Account_Setup_Screen.swift */; };
+		E2BE3EB5F884CD912BB2207E /* Login_Screen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CE56BE0749C1619FFF1A68B /* Login_Screen.swift */; };
+		E3881E174D7262E8742E164D /* Auth_View_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74FF1993EBE58FE75A50B1E5 /* Auth_View_Models.swift */; };
+		E71739CDC202C50FB30D39F4 /* Owner_Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828A842040A5A2F619327B92 /* Owner_Screens.swift */; };
+		F0610D22FE3C9CE5E87F8D20 /* Station_Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6254D4FA13C3EAA08604978 /* Station_Models.swift */; };
+		F98A356118F933968B0B113E /* System_Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CEF5112873AD050FCFB8721 /* System_Screens.swift */; };
+		FB6550BD73CA3CCF12F7D521 /* Session_Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C23B4F3D1B22E5A64F942D5 /* Session_Store.swift */; };
+		FD28C546364F44FA055E54C6 /* Car_Services_App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA34AEDF603460FDDAFDBC9 /* Car_Services_App.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B10A0F663D228543FF36B21 /* Checkout_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Checkout_Models.swift; sourceTree = "<group>"; };
+		101548568BCA204407DA8494 /* Orders_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Orders_Models.swift; sourceTree = "<group>"; };
+		158F83D2D3E4F18D3C18961D /* Bind_Screen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bind_Screen.swift; sourceTree = "<group>"; };
+		2BE1DBE680A03F8370282C73 /* Cars_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cars_Models.swift; sourceTree = "<group>"; };
+		2CE56BE0749C1619FFF1A68B /* Login_Screen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Login_Screen.swift; sourceTree = "<group>"; };
+		2FAB4DDC8CF713BF3F6E0FCB /* Car_Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car_Colors.swift; sourceTree = "<group>"; };
+		31B47695CE5DE3349A460C70 /* Scan_Cars_Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scan_Cars_Screens.swift; sourceTree = "<group>"; };
+		3679B011C7C2832845337D72 /* Api_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Api_Models.swift; sourceTree = "<group>"; };
+		3999976ED1F4CEAC115DCCCC /* App_Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App_Strings.swift; sourceTree = "<group>"; };
+		3DA66D42DBB1D475C2335179 /* System_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = System_Models.swift; sourceTree = "<group>"; };
+		48CD0B7DE15F2ED8AAD21D93 /* Auth_Repository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Auth_Repository.swift; sourceTree = "<group>"; };
+		502DF00DE434750BBF2A91C9 /* Car_Visuals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car_Visuals.swift; sourceTree = "<group>"; };
+		5466ACB90796CB8A8E839F08 /* Face_Scanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Face_Scanner.swift; sourceTree = "<group>"; };
+		57196C9E17B07E099BA90C63 /* Api_Result.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Api_Result.swift; sourceTree = "<group>"; };
+		5AFED274E302E04E463C592E /* Orders_Checkout_Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Orders_Checkout_Screens.swift; sourceTree = "<group>"; };
+		5CEF5112873AD050FCFB8721 /* System_Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = System_Screens.swift; sourceTree = "<group>"; };
+		5EA34AEDF603460FDDAFDBC9 /* Car_Services_App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car_Services_App.swift; sourceTree = "<group>"; };
+		63A96A77FE3BB01BF4DEDD99 /* Api_Client.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Api_Client.swift; sourceTree = "<group>"; };
+		67E2BFBCC0C35D4C2421C07A /* Money_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money_Models.swift; sourceTree = "<group>"; };
+		6F7090A4692340B49C0AB5DE /* Car_Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car_Theme.swift; sourceTree = "<group>"; };
+		74FF1993EBE58FE75A50B1E5 /* Auth_View_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Auth_View_Models.swift; sourceTree = "<group>"; };
+		828A842040A5A2F619327B92 /* Owner_Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Owner_Screens.swift; sourceTree = "<group>"; };
+		83040B3DFF6C410B1855FB12 /* Account_Setup_Screen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account_Setup_Screen.swift; sourceTree = "<group>"; };
+		8A574391FECB6AEEE7CA0071 /* Station_App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Station_App.swift; sourceTree = "<group>"; };
+		8B61A14548F5B1E8D6F0903F /* Car_Services_Api.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car_Services_Api.swift; sourceTree = "<group>"; };
+		8C23B4F3D1B22E5A64F942D5 /* Session_Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session_Store.swift; sourceTree = "<group>"; };
+		9B70C1A8E15BAD22065BC900 /* Home_Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home_Screens.swift; sourceTree = "<group>"; };
+		9D733E2E1F435B97694E3B49 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		9D80C20C84D4D13A8DD8293E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A7017F91B0E1E6A80EB51368 /* Day_Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day_Screens.swift; sourceTree = "<group>"; };
+		B8D173390A7A76E0158F7F4F /* Json_Value.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Json_Value.swift; sourceTree = "<group>"; };
+		CC6FEC6B1017F0E98E758388 /* Car_Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car_Components.swift; sourceTree = "<group>"; };
+		D09A8712F13AEC34022ADBF9 /* Car_Ui_Kit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car_Ui_Kit.swift; sourceTree = "<group>"; };
+		D33C8342706AB8D9206ED9C0 /* Team_Setup_Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Team_Setup_Screens.swift; sourceTree = "<group>"; };
+		D43313B38118F51FD8F2EDA9 /* App_Container.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App_Container.swift; sourceTree = "<group>"; };
+		D4CFCC3CC9DC863CA628C3D3 /* Car_Services.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Car_Services.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6254D4FA13C3EAA08604978 /* Station_Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Station_Models.swift; sourceTree = "<group>"; };
+		E63C023FDEAC18E0CC6EBC42 /* Home_View_Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home_View_Model.swift; sourceTree = "<group>"; };
+		FF3740A87944BC24C59FDD89 /* Station_Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Station_Core.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		026972AEE0C4ADEA3DEE5991 /* Core_Network */ = {
+			isa = PBXGroup;
+			children = (
+				63A96A77FE3BB01BF4DEDD99 /* Api_Client.swift */,
+				3679B011C7C2832845337D72 /* Api_Models.swift */,
+				57196C9E17B07E099BA90C63 /* Api_Result.swift */,
+				8B61A14548F5B1E8D6F0903F /* Car_Services_Api.swift */,
+				2BE1DBE680A03F8370282C73 /* Cars_Models.swift */,
+				0B10A0F663D228543FF36B21 /* Checkout_Models.swift */,
+				B8D173390A7A76E0158F7F4F /* Json_Value.swift */,
+				67E2BFBCC0C35D4C2421C07A /* Money_Models.swift */,
+				101548568BCA204407DA8494 /* Orders_Models.swift */,
+				E6254D4FA13C3EAA08604978 /* Station_Models.swift */,
+				3DA66D42DBB1D475C2335179 /* System_Models.swift */,
+			);
+			path = Core_Network;
+			sourceTree = "<group>";
+		};
+		28BCAB5ACB974C3FD114FA89 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D43313B38118F51FD8F2EDA9 /* App_Container.swift */,
+				5EA34AEDF603460FDDAFDBC9 /* Car_Services_App.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2C94D59971B132EE1C625A4C /* Core_Designsystem */ = {
+			isa = PBXGroup;
+			children = (
+				3999976ED1F4CEAC115DCCCC /* App_Strings.swift */,
+				2FAB4DDC8CF713BF3F6E0FCB /* Car_Colors.swift */,
+				CC6FEC6B1017F0E98E758388 /* Car_Components.swift */,
+				6F7090A4692340B49C0AB5DE /* Car_Theme.swift */,
+				D09A8712F13AEC34022ADBF9 /* Car_Ui_Kit.swift */,
+				502DF00DE434750BBF2A91C9 /* Car_Visuals.swift */,
+				5466ACB90796CB8A8E839F08 /* Face_Scanner.swift */,
+			);
+			path = Core_Designsystem;
+			sourceTree = "<group>";
+		};
+		35A42681F2D8C06B8CE26F53 /* Feature_Station */ = {
+			isa = PBXGroup;
+			children = (
+				A7017F91B0E1E6A80EB51368 /* Day_Screens.swift */,
+				9B70C1A8E15BAD22065BC900 /* Home_Screens.swift */,
+				5AFED274E302E04E463C592E /* Orders_Checkout_Screens.swift */,
+				828A842040A5A2F619327B92 /* Owner_Screens.swift */,
+				31B47695CE5DE3349A460C70 /* Scan_Cars_Screens.swift */,
+				8A574391FECB6AEEE7CA0071 /* Station_App.swift */,
+				FF3740A87944BC24C59FDD89 /* Station_Core.swift */,
+				5CEF5112873AD050FCFB8721 /* System_Screens.swift */,
+				D33C8342706AB8D9206ED9C0 /* Team_Setup_Screens.swift */,
+			);
+			path = Feature_Station;
+			sourceTree = "<group>";
+		};
+		4C1772471F7C1BC977F0211E /* Car_Services */ = {
+			isa = PBXGroup;
+			children = (
+				9D80C20C84D4D13A8DD8293E /* Info.plist */,
+				28BCAB5ACB974C3FD114FA89 /* App */,
+				2C94D59971B132EE1C625A4C /* Core_Designsystem */,
+				026972AEE0C4ADEA3DEE5991 /* Core_Network */,
+				9E75C36658B861599A055B87 /* Core_Security */,
+				7DB7CBD74C002C758199CDD6 /* Feature_Auth */,
+				F4B7E3BB3817533BD66804C4 /* Feature_Home */,
+				35A42681F2D8C06B8CE26F53 /* Feature_Station */,
+			);
+			path = Car_Services;
+			sourceTree = "<group>";
+		};
+		7DB7CBD74C002C758199CDD6 /* Feature_Auth */ = {
+			isa = PBXGroup;
+			children = (
+				83040B3DFF6C410B1855FB12 /* Account_Setup_Screen.swift */,
+				48CD0B7DE15F2ED8AAD21D93 /* Auth_Repository.swift */,
+				74FF1993EBE58FE75A50B1E5 /* Auth_View_Models.swift */,
+				158F83D2D3E4F18D3C18961D /* Bind_Screen.swift */,
+				2CE56BE0749C1619FFF1A68B /* Login_Screen.swift */,
+			);
+			path = Feature_Auth;
+			sourceTree = "<group>";
+		};
+		9512DB22F9585738B2426573 = {
+			isa = PBXGroup;
+			children = (
+				4C1772471F7C1BC977F0211E /* Car_Services */,
+				A478F249C5872E141586D941 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9E75C36658B861599A055B87 /* Core_Security */ = {
+			isa = PBXGroup;
+			children = (
+				9D733E2E1F435B97694E3B49 /* Keychain.swift */,
+				8C23B4F3D1B22E5A64F942D5 /* Session_Store.swift */,
+			);
+			path = Core_Security;
+			sourceTree = "<group>";
+		};
+		A478F249C5872E141586D941 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D4CFCC3CC9DC863CA628C3D3 /* Car_Services.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F4B7E3BB3817533BD66804C4 /* Feature_Home */ = {
+			isa = PBXGroup;
+			children = (
+				E63C023FDEAC18E0CC6EBC42 /* Home_View_Model.swift */,
+			);
+			path = Feature_Home;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		640AC51717F4FE96A7AB532B /* Car_Services */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1078828CA97E23F6C1CE590 /* Build configuration list for PBXNativeTarget "Car_Services" */;
+			buildPhases = (
+				9CD159DE435E0F25339F86FE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Car_Services;
+			packageProductDependencies = (
+			);
+			productName = Car_Services;
+			productReference = D4CFCC3CC9DC863CA628C3D3 /* Car_Services.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B47E848064ACC31E71F81DF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 5A9A17353B9B33C2399AE7B6 /* Build configuration list for PBXProject "Car_Services" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9512DB22F9585738B2426573;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A478F249C5872E141586D941 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				640AC51717F4FE96A7AB532B /* Car_Services */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9CD159DE435E0F25339F86FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DFAF2B9FC17A2C8FB4B96459 /* Account_Setup_Screen.swift in Sources */,
+				692B35A71D01AB60EA3676E3 /* Api_Client.swift in Sources */,
+				8FA623C98055E43CF6216772 /* Api_Models.swift in Sources */,
+				57CDEE6CDFADE74AD04C8F30 /* Api_Result.swift in Sources */,
+				A0A0414E67C1DED827DFFDE1 /* App_Container.swift in Sources */,
+				5A54051463BDE515C10066F6 /* App_Strings.swift in Sources */,
+				2053F4C75A97AA5122F6FFFB /* Auth_Repository.swift in Sources */,
+				E3881E174D7262E8742E164D /* Auth_View_Models.swift in Sources */,
+				07025B4E6154A88640655EEE /* Bind_Screen.swift in Sources */,
+				B8DB43CD8B2B9D539415982B /* Car_Colors.swift in Sources */,
+				5C4E9F19652AF143E3E3070A /* Car_Components.swift in Sources */,
+				77A952E98D1C7850077C512B /* Car_Services_Api.swift in Sources */,
+				FD28C546364F44FA055E54C6 /* Car_Services_App.swift in Sources */,
+				AD008D669790FCC3B7EAF6EB /* Car_Theme.swift in Sources */,
+				BC976FA20795542238B3FAC6 /* Car_Ui_Kit.swift in Sources */,
+				B2C6FEBC875EDE8D57022D1E /* Car_Visuals.swift in Sources */,
+				3F7AAF6658922D4AC0360CCC /* Cars_Models.swift in Sources */,
+				A1955E46A8BB2DCD872EF995 /* Checkout_Models.swift in Sources */,
+				B8658DD156C3CD94E9DCD385 /* Day_Screens.swift in Sources */,
+				BF15FA59229043DEFAE8E56D /* Face_Scanner.swift in Sources */,
+				342404CF3881C31E4F80F36D /* Home_Screens.swift in Sources */,
+				2879C0C9B0EE064B9FE00F05 /* Home_View_Model.swift in Sources */,
+				9FE51731121D47A776E2A3CF /* Json_Value.swift in Sources */,
+				63EC84A4F9A7F3DB0358C628 /* Keychain.swift in Sources */,
+				E2BE3EB5F884CD912BB2207E /* Login_Screen.swift in Sources */,
+				3C576B4415F95F2AD9D79108 /* Money_Models.swift in Sources */,
+				1019A11F3C88E2457574394F /* Orders_Checkout_Screens.swift in Sources */,
+				96461BE7AD7A6DEA4EE05BFA /* Orders_Models.swift in Sources */,
+				E71739CDC202C50FB30D39F4 /* Owner_Screens.swift in Sources */,
+				B4369DF645290FC52613751C /* Scan_Cars_Screens.swift in Sources */,
+				FB6550BD73CA3CCF12F7D521 /* Session_Store.swift in Sources */,
+				0512EECC4F3A597076CCA08B /* Station_App.swift in Sources */,
+				75175FB412FCA524544AAD8D /* Station_Core.swift in Sources */,
+				F0610D22FE3C9CE5E87F8D20 /* Station_Models.swift in Sources */,
+				DA7B1CE6DA2E4CA6C49C3FBA /* System_Models.swift in Sources */,
+				F98A356118F933968B0B113E /* System_Screens.swift in Sources */,
+				65A3C149F3F3A2955E7F54D3 /* Team_Setup_Screens.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		200E4C01E7B18E97254EF2F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Car_Services/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.carservices.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6BA07402698DE2E94B6E1198 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		AD904125C42FDDB1D05CE12E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Car_Services/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.carservices.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E4A9E59AF8E93247C503F46C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5A9A17353B9B33C2399AE7B6 /* Build configuration list for PBXProject "Car_Services" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4A9E59AF8E93247C503F46C /* Debug */,
+				6BA07402698DE2E94B6E1198 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1078828CA97E23F6C1CE590 /* Build configuration list for PBXNativeTarget "Car_Services" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				200E4C01E7B18E97254EF2F0 /* Debug */,
+				AD904125C42FDDB1D05CE12E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1B47E848064ACC31E71F81DF /* Project object */;
+}
