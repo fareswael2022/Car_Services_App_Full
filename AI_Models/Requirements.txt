@@ -22,7 +22,7 @@ peft>=0.12                # LoRA fine-tuning
 mediapipe>=0.10.14        # Face Landmarker (active liveness prompts)
 
 # Export
-onnx>=1.16
+onnx>=1.23.2
 onnxruntime>=1.19
 onnxsim>=0.4
 ai-edge-torch>=0.2        # PyTorch -> LiteRT (.tflite) for Android
