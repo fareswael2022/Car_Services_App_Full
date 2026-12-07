@@ -1,6 +1,6 @@
 # AI_Models/Requirements.txt  - Python 3.11 (Kaggle / Colab / local GPU)
 # Core
-torch>=2.4
+torch>=2.15.0
 torchvision>=0.19
 numpy>=1.26
 pandas>=2.2
