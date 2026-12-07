@@ -71,7 +71,7 @@ jobs:
         working-directory: ${{ matrix.app }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       # runtime dependencies must have no high / critical advisory; dev tools are reported, not blocking
