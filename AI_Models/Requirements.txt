@@ -17,7 +17,7 @@ ultralytics>=8.3          # YOLO11 detector (AGPL-3.0: commercial closed-source 
 editdistance>=0.8
 
 # Face recognition / liveness
-timm>=1.0                 # DINOv2 ViT-S backbone for the server liveness model
+timm>=1.0.31                 # DINOv2 ViT-S backbone for the server liveness model
 peft>=0.12                # LoRA fine-tuning
 mediapipe>=0.10.14        # Face Landmarker (active liveness prompts)
 
